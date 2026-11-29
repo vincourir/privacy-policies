@@ -81,3 +81,89 @@ OpenAI、Grok、Gemini、または自分で用意した接続先(その他)を�
 vincourir.apps@gmail.com
 
 [プライバシーポリシー](./udereco)
+
+---
+
+# Udereco Setup Guide (English)
+
+Last updated: 2026-11-29
+
+## Getting started
+
+1. Install Udereco on your iPhone. It is added to your Apple Watch automatically. If it is not, add it from Available Apps in the Watch app on your iPhone.
+2. Open Udereco on the watch and tap the red circle to start recording. You are asked to allow the microphone the first time.
+3. The recording is split every 5 minutes and sent to your iPhone. Open Udereco on the iPhone to see the text, grouped by conversation.
+
+While recording, the watch shows the elapsed time, the battery level, a Flag button (orange), and a Stop button. Moments you flag can be found later on the iPhone.
+
+## Choosing how to transcribe
+
+Choose under Transcription in Settings on the iPhone. The default is Fast.
+
+| Method | Good for | Sent externally | Cost |
+|---|---|---|---|
+| Fast | Looking back at the day's conversations | Nothing | None |
+| Accurate | Meetings where you don't want to miss anything | Nothing | None |
+| External AI Service | When you want more accuracy | Recordings | The service's fees |
+
+Fast and Accurate run on the iPhone, so recordings never leave the device.
+
+Fast turns a 5-minute recording into text in a few seconds and keeps working for a while after you close the app. It leaves out parts it cannot hear, so quiet voices may be missing. It requires iOS 26 or later. On earlier versions Fast is not shown and Accurate is the default.
+
+Accurate picks up quiet and distant voices. It takes tens of seconds for a 5-minute recording and works only while the app is open. When voices are far away, it may add sentences that were never spoken.
+
+You can transcribe only the important conversations again with Accurate. Choose Accurate in Settings, then tap Transcribe Again on the conversation screen.
+
+If you speak both Japanese and English, set Transcription Language to Auto (Japanese and English). Each recording is transcribed in whichever language it is in.
+
+## Using an external AI service
+
+You can choose OpenAI, Grok, Gemini, or your own endpoint (Other).
+
+1. Get an API key from the service's website.
+2. Under Transcription in Settings, choose External AI Service, choose the service, and paste the API key.
+3. Tap Test Connection to check that it works.
+4. Tap Agree to Send. A dialog shows where the data goes and what is sent. Nothing is sent until you agree.
+
+Fees are charged to you directly by each service. Gemini is not suited to conversations that mix Japanese and English.
+
+## Summary, To-Do, and Proofread
+
+When External AI Service is chosen under Transcription, the Summary and Proofread section appears. Turn on the switches to get a summary and to-dos for each conversation. Proofread asks the AI to correct transcription errors. All three send the transcript text to the external AI service, so they need an API key and your agreement to send. They are not available while Fast or Accurate is chosen.
+
+## Custom Words
+
+Add names of family, coworkers, and companies to help the external AI service spell them correctly in transcription and proofreading. Separate words with commas or line breaks.
+
+Fast does not use custom words, so the field is not shown. Accurate uses them only to remove lines where a custom word appears although nobody spoke.
+
+We recommend 10 to 20 words. With too many, the words may appear as text where nobody spoke.
+
+## Saving battery
+
+Set Send Audio to iPhone to Every Hour in Settings to make the watch battery last longer. To see the text sooner, tap the Send button on the watch to send the recordings right away.
+
+## How long audio is kept
+
+By default audio is deleted after 7 days. Text is kept. Under Keep Audio in Settings you can choose 30 Days, Forever, or Delete After Transcription.
+
+## Troubleshooting
+
+| Symptom | What to check |
+|---|---|
+| No text appears | Keep Udereco open on the iPhone and wait. Waiting means the recording is in the queue |
+| "Agree to Send not set" appears | Tap Agree to Send in Settings |
+| A message about Wi-Fi appears | Connect to Wi-Fi, or turn on Use Cellular Data |
+| The watch shows "Can't connect to iPhone" | Check that the iPhone is nearby and Bluetooth is on. Recordings stay on the watch and are sent when it reconnects |
+| The transcript looks wrong | Tap Transcribe Again on the conversation screen. Change the method or language first to use the new setting |
+| An English conversation becomes unreadable text | Set Transcription Language to Auto (Japanese and English) or English, then tap Transcribe Again |
+
+## When you record
+
+Get consent before recording a conversation. Follow the rules of your workplace or venue.
+
+## Contact
+
+vincourir.apps@gmail.com
+
+[Privacy Policy](./udereco)
