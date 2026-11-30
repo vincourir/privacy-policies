@@ -1,6 +1,6 @@
 # うでレコ 利用規約
 
-最終更新日: 2026-11-27
+最終更新日: 2026-11-30
 
 「うでレコ」(以下「本アプリ」)をご利用いただく前に、本規約をお読みください。本アプリを利用した時点で、本規約に同意したものとみなします。
 
@@ -24,7 +24,7 @@
 ## 3. 利用にあたってのお願い
 
 - 重要な内容は、元の音声や別の記録で確認してください。本アプリの記録を、唯一の記録や証拠として使わないでください。
-- 失いたくない録音や文字は、共有の機能で書き出すなどして、ご自身で控えを取ってください。音声は、設定した保存期間を過ぎると自動で削除されます。本アプリを削除すると、端末に保存したデータはすべて消えます。
+- 失いたくない録音や文字は、共有の機能で書き出すなどして、ご自身で控えを取ってください。音声は、設定した保存期間を過ぎると自動で削除されます。本アプリを削除すると、端末に保存した録音と文字は消えます。
 - 会話を録音するときは、相手の同意を得るなど、お住まいの地域の法令と、職場や施設の決まりに従ってください。録音とその利用は、お客様の責任で行ってください。
 
 ## 4. 外部AIサービス
@@ -54,12 +54,12 @@ vincourir.apps@gmail.com
 
 # Terms of Use (English)
 
-Last updated: 2026-11-27
+Last updated: 2026-11-30
 
 "Udereco" records audio on Apple Watch and transcribes it on iPhone. By using the app, you agree to these terms. Matters not covered here are governed by Apple's Licensed Application End User License Agreement.
 
 - **No warranty**: The developer does not warrant that recording will be uninterrupted or audible, that recordings, transcripts, summaries, or to-dos will not be lost or damaged, or that transcripts, summaries, to-dos, and proofreading will be accurate or complete. Transcripts and summaries may contain errors or sentences that were never spoken.
-- **Your responsibility**: Check important content against the original audio or another record, and do not rely on the app as your only record or as evidence. Keep your own copies of anything you cannot afford to lose. Audio is deleted automatically after the retention period you set, and deleting the app removes all data on the device. Follow local laws and the rules of your workplace or venue when recording conversations.
+- **Your responsibility**: Check important content against the original audio or another record, and do not rely on the app as your only record or as evidence. Keep your own copies of anything you cannot afford to lose. Audio is deleted automatically after the retention period you set, and deleting the app removes the recordings and transcripts on the device. Follow local laws and the rules of your workplace or venue when recording conversations.
 - **External AI services**: If you choose an external AI service, your use of it is governed by your agreement with that provider. The developer is not responsible for its fees, its handling of data, or changes to the service.
 - **Limitation of liability**: Except in cases of willful misconduct or gross negligence by the developer, the developer is liable only for ordinary, direct damages, and the total amount is limited to the price you paid for the app.
 - **Changes**: The developer may change these terms or the app, or stop offering the app. Revised terms apply once posted on this page.
