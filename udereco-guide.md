@@ -1,12 +1,12 @@
 # うでレコ 設定ガイド
 
-最終更新日: 2026-11-26
+最終更新日: 2026-11-30
 
 ## はじめかた
 
 1. iPhoneに「うでレコ」を入れると、Apple Watchにも自動で入ります。入らないときは、iPhoneのWatchアプリの「利用可能なApp」から入れてください。
 2. Watchで「うでレコ」を開き、赤い丸を押すと録音が始まります。はじめにマイクの許可を求められます。
-3. 録音は5分ごとに区切られ、iPhoneへ送られます。iPhoneで「うでレコ」を開くと、会話ごとに文字が並びます。
+3. 録音は1時間ごとにまとめてiPhoneへ送られます。録音を止めたときは、すぐに送られます。iPhoneで「うでレコ」を開くと、会話ごとに文字が並びます。
 
 録音中のWatchには経過時間、電池の残り、フラグのボタン(オレンジ)、停止のボタンが出ます。フラグを押した場所はあとでiPhoneの画面で見つけられます。
 
@@ -55,11 +55,11 @@ OpenAI、Grok、Gemini、または自分で用意した接続先(その他)を�
 
 ## 電池を長持ちさせる
 
-「設定」の「iPhoneへ音声を送る間隔」を「1時間ごと」にすると、Watchの電池が長持ちします。すぐに文字を見たいときは、Watchの画面の「○本を送信」を押すと、その場で送れます。
+はじめの設定では、録音は1時間ごとにまとめてiPhoneへ送られます。「設定」の「iPhoneへ音声を送る間隔」を長くするほど、Watchの電池が長持ちします。録音中にすぐ文字を見たいときは、Watchの画面を下へ送って「○本を転送」を押すと、その場で送れます。
 
 ## 音声の保存期間
 
-音声は、はじめの設定では7日で消えます。文字は残ります。「設定」の「保存期間」で、30日、無期限、文字起こし後に都度削除から選べます。
+音声は、はじめの設定では7日で消えます。文字は残ります。まだ文字にしていない音声は、保存期間を過ぎても消えません。「設定」の「保存期間」で、30日、無期限、文字起こし後に都度削除から選べます。
 
 ## 困ったとき
 
@@ -70,6 +70,8 @@ OpenAI、Grok、Gemini、または自分で用意した接続先(その他)を�
 | 「Wi-Fi接続時に作成」と出る | Wi-Fiにつなぐか、「モバイルデータ通信を使用」をオンにする |
 | Watchに「iPhoneに接続できません」と出る | iPhoneが近くにあるか、Bluetoothがオンかを確かめる。録音はWatchに残り、つながると送られます |
 | 文字起こしがおかしい | 会話の画面で「再度文字起こし」を押す。方法や言語を変えてから押すと、新しい設定でやり直します |
+| Watchに「設定>プライバシーとセキュリティ>マイクで許可してください」と出る | Watchの「設定」の「プライバシーとセキュリティ」の「マイク」で、うでレコをオンにする |
+| 「APIキーが正しくありません」と出る | 「設定」でAPIキーを貼り直し、「接続を確認」を押す |
 | 英語の会話が読めない文字になる | 「文字起こしの言語」を「自動(日英混在)」か「English」にして、「再度文字起こし」を押す |
 
 ## 録音するときのお願い
@@ -86,13 +88,13 @@ vincourir.apps@gmail.com
 
 # Udereco Setup Guide (English)
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 ## Getting started
 
 1. Install Udereco on your iPhone. It is added to your Apple Watch automatically. If it is not, add it from Available Apps in the Watch app on your iPhone.
 2. Open Udereco on the watch and tap the red circle to start recording. You are asked to allow the microphone the first time.
-3. The recording is split every 5 minutes and sent to your iPhone. Open Udereco on the iPhone to see the text, grouped by conversation.
+3. Recordings are sent to your iPhone every hour, or as soon as you stop recording. Open Udereco on the iPhone to see the text, grouped by conversation.
 
 While recording, the watch shows the elapsed time, the battery level, a Flag button (orange), and a Stop button. Moments you flag can be found later on the iPhone.
 
@@ -114,7 +116,7 @@ Accurate picks up quiet and distant voices. It takes tens of seconds for a 5-min
 
 You can transcribe only the important conversations again with Accurate. Choose Accurate in Settings, then tap Transcribe Again on the conversation screen.
 
-If you speak both Japanese and English, set Transcription Language to Auto (Japanese and English). Each recording is transcribed in whichever language it is in.
+If you speak both Japanese and English, set Language to Auto (Japanese and English). Each recording is transcribed in whichever language it is in.
 
 ## Using an external AI service
 
@@ -141,11 +143,11 @@ We recommend 10 to 20 words. With too many, the words may appear as text where n
 
 ## Saving battery
 
-Set Send Audio to iPhone to Every Hour in Settings to make the watch battery last longer. To see the text sooner, tap the Send button on the watch to send the recordings right away.
+By default, recordings are sent to your iPhone every hour. A longer interval under Send Audio to iPhone in Settings makes the watch battery last longer. To see the text sooner while recording, scroll down on the watch and tap Send Files to send the recordings right away.
 
 ## How long audio is kept
 
-By default audio is deleted after 7 days. Text is kept. Under Keep Audio in Settings you can choose 30 Days, Forever, or Delete After Transcription.
+By default audio is deleted after 7 days. Text is kept. Audio that has not been transcribed yet is kept even after that period. Under Keep Audio in Settings you can choose 30 Days, Forever, or Delete After Transcription.
 
 ## Troubleshooting
 
@@ -156,7 +158,9 @@ By default audio is deleted after 7 days. Text is kept. Under Keep Audio in Sett
 | A message about Wi-Fi appears | Connect to Wi-Fi, or turn on Use Cellular Data |
 | The watch shows "Can't connect to iPhone" | Check that the iPhone is nearby and Bluetooth is on. Recordings stay on the watch and are sent when it reconnects |
 | The transcript looks wrong | Tap Transcribe Again on the conversation screen. Change the method or language first to use the new setting |
-| An English conversation becomes unreadable text | Set Transcription Language to Auto (Japanese and English) or English, then tap Transcribe Again |
+| The watch shows "Allow in Settings > Privacy & Security > Microphone" | On the watch, open Settings > Privacy & Security > Microphone and turn on Udereco |
+| "API key is invalid" appears | Paste the API key again in Settings, then tap Test Connection |
+| An English conversation becomes unreadable text | Set Language to Auto (Japanese and English) or English, then tap Transcribe Again |
 
 ## When you record
 
