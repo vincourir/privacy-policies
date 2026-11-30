@@ -123,7 +123,7 @@ You can choose OpenAI, Grok, Gemini, or your own endpoint (Other).
 1. Get an API key from the service's website.
 2. Under Transcription in Settings, choose External AI Service, choose the service, and paste the API key.
 3. Tap Test Connection to check that it works.
-4. Tap Agree to Send. A dialog shows where the data goes and what is sent. Nothing is sent until you agree.
+4. Tap Allow Sending. A dialog shows where the data goes and what is sent. Nothing is sent until you allow it.
 
 Fees are charged to you directly by each service. Gemini is not suited to conversations that mix Japanese and English.
 
@@ -152,7 +152,7 @@ By default audio is deleted after 7 days. Text is kept. Under Keep Audio in Sett
 | Symptom | What to check |
 |---|---|
 | No text appears | Keep Udereco open on the iPhone and wait. Waiting means the recording is in the queue |
-| "Agree to Send not set" appears | Tap Agree to Send in Settings |
+| "Sending not allowed" appears | Tap Allow Sending in Settings |
 | A message about Wi-Fi appears | Connect to Wi-Fi, or turn on Use Cellular Data |
 | The watch shows "Can't connect to iPhone" | Check that the iPhone is nearby and Bluetooth is on. Recordings stay on the watch and are sent when it reconnects |
 | The transcript looks wrong | Tap Transcribe Again on the conversation screen. Change the method or language first to use the new setting |
